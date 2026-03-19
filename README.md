@@ -1,2 +1,3 @@
-# ultra-knowledge-base-v38h
-Automated issue comment bot repository
+# Ultra Knowledge Base V38H
+
+Automated issue comment bot repository.
